@@ -1,0 +1,152 @@
+/* Container to hold sidebar + content side-by-side */
+.container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f4f4f4;
+  width: 100vw;
+}
+
+/* Sidebar fix width */
+.sidebarContainer {
+  width: 250px;
+  background-color: #fff;
+  border-right: 1px solid #ccc;
+  padding: 20px;
+}
+
+/* Main content takes remaining space */
+.mainContent {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Card styles (you already have this, just fixed width) */
+.card {
+  display: flex;
+  gap: 20px;
+  padding: 16px;
+  background: #f8f8f8;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 100%;
+}
+
+.card {
+  display: flex;
+  gap: 20px;
+  padding: 16px;
+  background: #f8f8f8;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.image {
+  width: 150px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.details h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.details p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.bookBtn {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.bookBtn:hover {
+  background-color: #005fd1;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  margin: 10px 0;
+  text-align: left;
+}
+
+.formGroup label {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.formGroup input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+/* Existing Modal Styles - Keep these if already present */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal {
+  background-color: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  width: 400px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.confirmBtn {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  margin: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.closeBtn {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  margin: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.formGroup select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+  font-size: 14px;
+}
+.formGroup select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+  font-size: 14px;
+  margin-top: 5px;
+}

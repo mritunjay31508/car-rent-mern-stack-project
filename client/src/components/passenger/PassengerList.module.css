@@ -1,0 +1,81 @@
+.passengerContainer {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.passengerContainer h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.passengerTable {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.passengerTable th,
+.passengerTable td {
+  border: 1px solid #ddd;
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 14px;
+  color: black;
+}
+
+.passengerTable th {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.passengerTable tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.passengerTable tr:hover {
+  background-color: #f1f1f1;
+}
+
+.actionBtn {
+  padding: 6px 12px;
+  margin-right: 5px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 13px;
+  transition: background-color 0.3s ease;
+}
+
+.block {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.block:hover {
+  background-color: #e0a800;
+}
+
+.unblock {
+  background-color: #28a745;
+  color: white;
+}
+
+.unblock:hover {
+  background-color: #218838;
+}
+
+.delete {
+  background-color: #dc3545;
+  color: white;
+}
+
+.delete:hover {
+  background-color: #c82333;
+}

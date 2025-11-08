@@ -1,0 +1,335 @@
+.homeContainer {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Hero Banner */
+.heroBanner {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('/images/hero-banner.jpg') center/cover no-repeat;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+  border-radius: 16px;
+  animation: fadeIn 1.5s ease-in-out;
+  margin-bottom: 60px;
+}
+.heroBanner h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  animation: slideInUp 1s ease-in-out;
+}
+.heroBanner p {
+  font-size: 1.2rem;
+  color: #ddd;
+  animation: slideInUp 1.2s ease-in-out;
+}
+
+/* CTA Section */
+.ctaSection {
+  margin: 80px auto;
+  background: #007bff;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+  border-radius: 12px;
+}
+.ctaSection h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+.ctaSection p {
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+}
+.ctaButton {
+  background-color: white;
+  color: #007bff;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.ctaButton:hover {
+  background-color: #f1f1f1;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.heading {
+  font-size: 4rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  text-align: center;
+  color: #222;
+}
+
+.subheading {
+  text-align: center;
+  font-size: 1.25rem;
+  color:#000000;
+  margin-bottom: 50px;
+}
+
+.searchBox {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+}
+
+.input {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  min-width: 240px;
+  font-size: 2rem;
+}
+
+.searchBtn {
+  padding: 12px 24px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.searchBtn:hover {
+  background-color: #218838;
+}
+
+.carsSection {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin: 60px 0 100px;
+}
+
+.carCard {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  width: 270px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  background-color: #fff;
+  transition: 0.3s ease;
+}
+.carCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.carImage {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.carTitle {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin: 10px 0 5px;
+  color: #333;
+}
+
+.carPrice {
+  color: green;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.carLocation {
+  font-size: 0.95rem;
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.bookBtn {
+  margin-top: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.bookBtn:hover {
+  background-color: #0056b3;
+}
+
+/* WHY CHOOSE US */
+.whyChooseUs {
+  margin: 80px auto 60px;
+  text-align: center;
+  padding: 30px 20px;
+  background-color: #00ffff;
+  border-radius: 16px;
+}
+.whyChooseUs h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #000000;
+}
+.reasons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.reasonCard {
+  width: 280px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.6s ease, background-color 0.4s ease;
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+.reasonCard:hover {
+  transform: rotateY(360deg);
+}
+
+/* Unique Colors on Hover */
+.reasons .reasonCard:nth-child(1):hover {
+  background-color: #9932cc; /* Light Blue */
+}
+.reasons .reasonCard:nth-child(2):hover {
+  background-color: #9932cc; /* Light Pink */
+}
+.reasons .reasonCard:nth-child(3):hover {
+  background-color: #9932cc; /* Light Green */
+}
+
+.reasonCard img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+.reasonCard h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 8px;
+}
+.reasonCard p {
+  color: #000000;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+
+/* servises */
+.servicesSection {
+  margin: 60px auto;
+  text-align: center;
+}
+.servicesSection h2 {
+  font-size: 3rem;
+  margin-bottom: 25px;
+  color: #222;
+}
+.servicesList {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+  font-size: 1.5rem;
+  color: #222;
+  display: inline-block;
+  text-align: left;
+}
+.servicesList li {
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+.servicesList li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: green;
+} 
+/* Testimonials */
+.testimonials {
+  margin: 80px 0;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.testimonialCards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.testimonialCard {
+  width: 320px;
+  height: 220px;
+  background: #00ffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  font-style: italic;
+  color: black;
+  position: relative;
+  transition: transform 0.8s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+/* ✅ Hover: only rotate */
+.testimonialCard:hover {
+  transform: rotateY(360deg);
+}
+
+.testimonialCard h4 {
+  margin-top: 15px;
+  font-weight: bold;
+  color: black;
+}
+
+/* ✅ Responsive */
+@media (max-width: 768px) {
+  .testimonialCard {
+    width: 90%;
+    height: auto;
+  }
+}
+   

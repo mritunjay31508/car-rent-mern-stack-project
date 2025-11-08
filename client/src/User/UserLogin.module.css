@@ -1,0 +1,91 @@
+.container {
+  background-color: #f4f4f4;
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: 4rem auto; /* 👈 Center horizontally */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.formGroup {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.input,
+.select {
+  padding: 8px 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: border-color 0.3s ease;
+  background-color: white;
+  color: black;
+}
+
+.input:focus,
+.select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 0;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  width: 100%;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+
+.message {
+  margin-top: 15px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.success {
+  color: green;
+}
+
+.error {
+  color: red;
+  white-space: pre-wrap;
+}
+.registerLink {
+  margin-top: 1rem;
+  color: #ddd;
+  font-size: 0.95rem;
+}
+
+.linkText {
+  color: #4ca1af;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: underline;
+}
+.linkText:hover {
+  color: #63c3cd;
+}
